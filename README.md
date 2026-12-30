@@ -21,3 +21,7 @@ For the pins use something round with about 0.5mm, cut off 1N4148 legs work well
 The board is 11.2 x 20.6mm, so a bit wider than a normal DIP chip. Check that there is enough space around your socket.
 
 Rev 1 is not tested yet.
+
+### License
+
+Free for private, non-commercial use. Companies are not allowed to use it. See [LICENSE](LICENSE).
